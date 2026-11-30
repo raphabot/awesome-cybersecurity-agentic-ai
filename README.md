@@ -133,6 +133,7 @@
 - [MAREF](https://github.com/maref-org/maref) - Governance-first agent runtime for securing agentic AI: TLA+-verified Gray Code governance state machine, per-agent Ed25519 identity, Merkle audit chain. Covers all 10 OWASP Top 10 for Agentic Applications (ASI01-ASI10) risks with an in-repo claim-to-code mapping.
 - [Microsoft AutoGen](https://github.com/microsoft/autogen) - Framework for orchestrating multi-agent systems, enabling collaborative AI agents for complex cybersecurity and automation tasks.
 - [Microsoft Semantic Kernel](https://github.com/microsoft/semantic-kernel) - Context-aware agentic AI framework for integrating semantic reasoning and automation in security operations.
+- [Secure AI Development Kit](https://github.com/michalarchitect/secure-ai-development-kit) - Open, bilingual AGENTS.md baseline and agent skills for secure AI-assisted coding (dependencies, secrets, prompt injection, agent permissions, SBOM), installable as a Claude Code plugin.
 
 ## Datasets
 - [CICIDS 2017/2018](https://www.unb.ca/cic/datasets/) - Realistic network traffic datasets with labeled attacks for developing and benchmarking agentic cybersecurity solutions.
