@@ -108,6 +108,7 @@
 - [rust-in-peace](https://github.com/scadastrangelove/rust-in-peace) - Agentic Rust security-review harness for finding, triaging, fuzz-verifying, reporting, and patching unsafe/FFI memory bugs, panic-DoS, and deserialization-trust issues with Miri, ASan, and cargo-fuzz.
 - [SafetyCard](https://github.com/safetycard/safetycard) - Safety-check MCP servers and AI agents against the OWASP agentic Top 10, and get the safest setup to run them.
 - [ScopeHaven](https://github.com/YusefSyed/scopehaven-oss) - Open-source CLI and GitHub Action that tests what an AI agent actually did in an app, per identity, from the app's own records (wrong account, wrong tenant, a blocked refund reported as done).
+- [Secure AI Development Kit](https://github.com/michalarchitect/secure-ai-development-kit) - Open, bilingual AGENTS.md baseline and agent skills for secure AI-assisted coding (dependencies, secrets, prompt injection, agent permissions, SBOM), installable as a Claude Code plugin.
 - [ShellWard](https://github.com/jnMetaCode/shellward) - AI agent security middleware with 8-layer defense-in-depth — prompt injection detection (32 rules), DLP-style data flow tracking (read PII → outbound send = blocked), dangerous command blocking, PII/API key scanning. Works as SDK or OpenClaw plugin. Zero dependencies.
 - [Skill Safe](https://skillsafe.online/) - Free hosted pre-install security checks for AI agent skills and MCP servers. Accepts public URLs or source uploads and reports traceable findings, practical fixes, and limitations.
 - [skillock](https://github.com/ruslanlap/skillock) - Security-first package manager for AI agent skills that scans before install, blocks risky instructions, and writes a lockfile with pinned refs and SHA-256 hashes across Claude Code, Codex, Cursor, and Hermes.
@@ -133,7 +134,6 @@
 - [MAREF](https://github.com/maref-org/maref) - Governance-first agent runtime for securing agentic AI: TLA+-verified Gray Code governance state machine, per-agent Ed25519 identity, Merkle audit chain. Covers all 10 OWASP Top 10 for Agentic Applications (ASI01-ASI10) risks with an in-repo claim-to-code mapping.
 - [Microsoft AutoGen](https://github.com/microsoft/autogen) - Framework for orchestrating multi-agent systems, enabling collaborative AI agents for complex cybersecurity and automation tasks.
 - [Microsoft Semantic Kernel](https://github.com/microsoft/semantic-kernel) - Context-aware agentic AI framework for integrating semantic reasoning and automation in security operations.
-- [Secure AI Development Kit](https://github.com/michalarchitect/secure-ai-development-kit) - Open, bilingual AGENTS.md baseline and agent skills for secure AI-assisted coding (dependencies, secrets, prompt injection, agent permissions, SBOM), installable as a Claude Code plugin.
 
 ## Datasets
 - [CICIDS 2017/2018](https://www.unb.ca/cic/datasets/) - Realistic network traffic datasets with labeled attacks for developing and benchmarking agentic cybersecurity solutions.
