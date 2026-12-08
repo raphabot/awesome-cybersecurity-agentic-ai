@@ -45,6 +45,7 @@
 - [techkar1m/scanify-mcp](https://github.com/techkar1m/scanify-mcp) - MCP server that checks a link before an agent opens it, and a sign-in or payment page before it types a password or pays: allow, review or block with the reasons. Hosted at mcp.scanify.to, free without a key.
 - [urldna/mcp](https://github.com/urldna/mcp) - urlDNA MCP server for phishing detection and URL analysis through advanced contextual scanning.
 - [voidly-ai/mcp-server](https://www.npmjs.com/package/@voidly/mcp-server) - Global internet censorship intelligence MCP server with 116 tools across 119+ countries. OONI / IODA / CensoredPlanet evidence, 5,356 citable incidents, ISP-level risk scoring, ML-driven shutdown forecasting (Sentinel), and domain accessibility checks for nation-state network interference. Free read endpoints, no API key.
+- [xgbtxy/ap](https://github.com/xgbtxy/ap) - Pure-Rust 37-tool local MCP server (`io.github.xgbtxy/ap`) and CLI with Tree-sitter AST & 7-axis Solidity security attack-surface scanning, SQLite FTS5 log triage, headless CDP probing, and process sandboxing.
 
 ## Research
 - [agentic-anti-patterns](https://github.com/jimliu741523/agentic-anti-patterns) - Curated catalog of 20 documented LLM-agent failure modes (prompt injection via tool output, MCP server trust boundary collapse, RAG retrieval poisoning, exfiltration via agent-initiated fetch, autonomy creep, multi-agent vertical-domain failure, and more) with symptoms, root causes, mitigations, and detection methods per entry.
