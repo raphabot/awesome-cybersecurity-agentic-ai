@@ -13,6 +13,7 @@
 - [Communities](#communities)
 
 ## MCP Servers
+- [foredstudio/oleg-x402-tools](https://github.com/foredstudio/oleg-x402-tools) - Remote x402 v2.18 Base USDC MCP server (`https://x402.fored.id/mcp`) with 173 automated DNS/TLS, HTTP headers, OpenAPI, Solidity, Docker/K8s, IAM, and supply-chain security audit tools.
 - [addcontent/nuclei-mcp](https://github.com/addcontent/nuclei-mcp) -  MCP server implementation for Nuclei, a fast and customizable vulnerability scanner.
 - [alexgoller/illumio-mcp-server](https://github.com/alexgoller/illumio-mcp-server) - MCP server for Illumio PCE, enabling AI-driven workload management, label operations, and traffic flow analysis for security.
 - [aristiun/aribot-mcp](https://github.com/aristiun/aribot-mcp) - Remote MCP server for security work: STRIDE/LINDDUN threat modeling mapped to NIST/ISO 27001/SOC 2 with traceability from each threat to its control and fix, plus code, CI/CD, cloud, shadow-AI and API scanning, and remediation applied on approval. Streamable HTTP, OAuth 2.1.
