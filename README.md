@@ -57,6 +57,7 @@
 - [Dynamic-Risk-Assessment](https://arxiv.org/abs/2505.18384) - Dynamic risk assessment specifically for offensive cybersecurity agents, offering insights into evaluating the risks and potential impact of autonomous attack tools.
 - [LLM Agents for Automated Penetration Testing](https://arxiv.org/abs/2402.02444) - Paper on leveraging LLM-based agents for autonomous penetration testing and red teaming.
 - [Multi-Agent Systems for Cybersecurity](https://arxiv.org/abs/2107.07229) - Survey and research on the application of multi-agent systems in cybersecurity, including threat detection and response.
+- [Simbian-1 Forester](https://simbian.ai/research/forester) - Research on post-training a 27B open weight model with reinforcement learning for threat hunting, rewarded on how much of an attack it finds, with Cyber Defense Benchmark results, training curves and ablations.
 
 ## Tools
 - [agent-policy-gateway](https://github.com/howardhsieh/agent-policy-gateway) - Python reference monitor for AI agent tool calls: YAML policies, dual-label and per-value taint tracking, call-history rules and a hash-chained audit log, with adapters for MCP, OpenAI, Anthropic and LangChain.
