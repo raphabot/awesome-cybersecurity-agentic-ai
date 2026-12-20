@@ -13,6 +13,7 @@
 - [Communities](#communities)
 
 ## MCP Servers
+- [95xp4qk8y5-code/axivault-mcp-toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) - Standalone MIT-licensed Python MCP server (stdio, zero dependencies, no API keys required) providing offline MCP tool-poisoning & hidden-Unicode prompt-injection scanning, Cancun/Pectra EVM & EIP-7702 bytecode disassembly, keyless OSV.dev + FIRST.org EPSS vulnerability gating, and optional Streamable HTTP ERC-8004/ERC-8183 smart-contract security feeds.
 - [addcontent/nuclei-mcp](https://github.com/addcontent/nuclei-mcp) -  MCP server implementation for Nuclei, a fast and customizable vulnerability scanner.
 - [alexgoller/illumio-mcp-server](https://github.com/alexgoller/illumio-mcp-server) - MCP server for Illumio PCE, enabling AI-driven workload management, label operations, and traffic flow analysis for security.
 - [aristiun/aribot-mcp](https://github.com/aristiun/aribot-mcp) - Remote MCP server for security work: STRIDE/LINDDUN threat modeling mapped to NIST/ISO 27001/SOC 2 with traceability from each threat to its control and fix, plus code, CI/CD, cloud, shadow-AI and API scanning, and remediation applied on approval. Streamable HTTP, OAuth 2.1.
