@@ -67,6 +67,7 @@
 - [Simbian-1 Forester](https://simbian.ai/research/forester) - Research on post-training a 27B open weight model with reinforcement learning for threat hunting, rewarded on how much of an attack it finds, with Cyber Defense Benchmark results, training curves and ablations.
 
 ## Tools
+- [Agent Coach (Upskill)](https://upskill.coach/library) - Free hosted library of agent skills, MCP servers and repos where each recommendable item is statically scanned at a pinned commit before listing.
 - [agent-policy-gateway](https://github.com/howardhsieh/agent-policy-gateway) - Python reference monitor for AI agent tool calls: YAML policies, dual-label and per-value taint tracking, call-history rules and a hash-chained audit log, with adapters for MCP, OpenAI, Anthropic and LangChain.
 - [agent-security-skills](https://github.com/howardhsieh/agent-security-skills) - Security skills and guardrails for AI coding agents: A-F checkup of Claude Code, Codex and Cursor setups, pre-install audit of skills and plugins, runtime guard hooks, trace detection and incident response.
 - [AgentFence](https://github.com/agentfence/agentfence) - Open-source platform for automatically testing AI agent security, detecting vulnerabilities like prompt injection, secret leakage, and system instruction exposure.
