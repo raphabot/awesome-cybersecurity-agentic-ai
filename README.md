@@ -170,6 +170,7 @@
 - [PromptTrace](https://prompttrace.airedlab.com) - Free hands-on AI security training platform. Practice prompt injection, RAG poisoning, and tool exploitation against real LLMs with full prompt stack visibility. Includes 10 labs, a 15-level CTF (The Gauntlet), and 9 learning modules aligned with OWASP Top 10 for LLMs.
 - [RansomLeak AI Security Training](https://ransomleak.com/catalogue/ai-security/) - Free, browser-based interactive exercises covering the OWASP Top 10 for LLM Applications and the OWASP Top 10 for Agentic Applications, including agent goal hijacking, tool misuse and excessive agency. No signup needed for individual learners.
 - [Securing Agentic Systems](https://appsec.training/courses/securing-agentic-systems) - Free course by AppSec.training with eight lessons and eight hands-on labs on attacking and defending LLM agents, covering threat modeling, sandboxing, safe tool design, MCP security and guardrails.
+- [VibeHacking](https://github.com/lsszz2100/VibeHacking) - Open-source AI-era security curriculum (75 sections, 526 chapters) with a browser terminal wargame of 4,375 challenges.
 
 ## Communities
 - [AI Cyber Alliance](https://ai-cyber-alliance.org) - Practitioner-driven community at the intersection of AI and cybersecurity, running bi-weekly in-person meetups of short technical talks, Q&A, and networking for engineers, researchers, and maintainers — no vendor pitches. Currently meets in San Francisco, the Bay Area, Washington DC, Boston, and Austin, with more cities to be announced.
