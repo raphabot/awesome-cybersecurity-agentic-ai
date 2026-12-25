@@ -162,6 +162,7 @@
 - [UNSW-NB15](https://research.unsw.edu.au/projects/unsw-nb15-dataset) - Network traffic and labeled attack data for training and evaluating AI-based intrusion detection and response agents.
 
 ## Learning Resources/Podcast
+- [Agent & MCP Security Handbook](https://github.com/lsszz210/agent-mcp-security-handbook) - Open-source curriculum of 27 chapters and 28 Docker labs on AI agent and MCP security: tool poisoning, indirect prompt injection, sandbox escapes, memory poisoning, delegation chains and zero-trust MCP gateways (Korean).
 - [Agentic Security Newsletter](https://agenticsecurity.substack.com/) - A Newsletter that explores how autonomous, AI-driven agents are reshaping both offensive and defensive security. Each issue dives into the latest in tactics, tools, and ideas defining the future of security.
 - [AI Security Podcast](https://www.aisecuritypodcast.com/) - Interviews with CISOs of Anthrophic, DeepMind and more doing amazing work in LLM and cybersecurity. Topics include Agentic AI, Red Team with AI, AI for Security and Security from AI & more. The show is hosted by 2 former CISOs and currently has the largest CISO & Tech Leader audience for AI Security.
 - [Awesome Security Agent Harnesses](https://github.com/Ed-Marcavage/awesome-security-agent-harnesses) - Curated list of open-source security agent harnesses: AI pentesting agents, AI SOC agents, code audit and fuzzing harnesses, agent sandboxes, cyber ranges, and benchmarks.
