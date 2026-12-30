@@ -101,6 +101,7 @@
 - [`CAI` (Cybersecurity AI)](https://github.com/aliasrobotics/CAI) - Open-source Bug Bounty-ready AI system with hierarchical agentic patterns, supporting autonomous penetration testing, vulnerability discovery, and multi-agent cybersecurity workflows.
 - [ClawSearch](https://clawsearch.com/) - Search engine for AI agent skills with security-first indexing, surfacing audit results, risk scores, and safe alternatives for MCP servers and agent tools.
 - [ClawSec](https://clawsec.com/) - Security audit platform for AI agent skills with 5-tier analysis including static, dynamic, behavioral, Firecracker sandbox execution, and LLM-assisted review.
+- [Customshouse](https://github.com/kkschauhan/customshouse) - Open-source guard for browser agents and MCP tool calls that traces who wrote each outgoing value and holds the ones the user didn't ask for.
 - [CybeDefend](https://github.com/CybeDefend/cybedefend) - Open-source security audit skill for Claude Code, Codex and Cursor: runs Opengrep, Trivy, Gitleaks and zizmor, then has the agent hunt business logic and access-rights flaws and prove each one with an exploit written as a test.
 - [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) - Autonomous AI penetration testing platform where Markdown methodology playbooks orchestrate 80+ offensive tools via MCP across web, cloud, Active Directory, Kubernetes and API targets, keeping an evidence trail for every finding.
 - [Decepticon](https://github.com/BitterSecurity/Decepticon) - Open-source autonomous red-team agent harness for authorized security testing.
