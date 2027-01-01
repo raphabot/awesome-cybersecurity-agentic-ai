@@ -69,6 +69,7 @@
 - [Dynamic-Risk-Assessment](https://arxiv.org/abs/2505.18384) - Dynamic risk assessment specifically for offensive cybersecurity agents, offering insights into evaluating the risks and potential impact of autonomous attack tools.
 - [LLM Agents for Automated Penetration Testing](https://arxiv.org/abs/2402.02444) - Paper on leveraging LLM-based agents for autonomous penetration testing and red teaming.
 - [Multi-Agent Systems for Cybersecurity](https://arxiv.org/abs/2107.07229) - Survey and research on the application of multi-agent systems in cybersecurity, including threat detection and response.
+- [PCI DSS 6.4.3 & 11.6.1 Checkout CSP/SRI Empirical Audit (N=250)](https://kkhomej33-netizen.github.io/noctua-open-index/studies/pci-dss-checkout-csp-sri-audit.html) - Empirical benchmark of 250 public e-commerce checkout script surfaces, CSP/SRI coverage, and client-side supply-chain compliance baselines for autonomous security auditing.
 - [Simbian-1 Forester](https://simbian.ai/research/forester) - Research on post-training a 27B open weight model with reinforcement learning for threat hunting, rewarded on how much of an attack it finds, with Cyber Defense Benchmark results, training curves and ablations.
 
 ## Tools
@@ -128,6 +129,7 @@
 - [OWASP Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard) - An official OWASP incubator project that detects and blocks AI agent memory poisoning attacks (OWASP ASI06). Provides drop-in middleware for LangChain, AutoGen, and CrewAI pipelines with real-time threat detection, sanitization hooks, and audit logging. `pip install agent-memory-guard`.
 - [owlwarden](https://github.com/suthat/owlwarden) - Open-source offline CLI that scans Node.js application code and the configuration coding agents load from a repository (hooks, MCP declarations, instruction files, editor tasks), with SARIF output and a read-only MCP server.
 - [parallax](https://github.com/agent-defense/parallax) - Runtime security engine for AI agents. Blocks prompt injection, dangerous tool calls, and secret leaks in microseconds. Single Rust binary, one YAML config, framework-agnostic.
+- [pci-643-script-inventory-action](https://github.com/kkhomej33-netizen/pci-643-script-inventory-action) - Open-source GitHub Action that builds deterministic payment-page third-party script inventories, SHA-384 SRI hashes, and CSP drift diffs for PCI DSS 6.4.3 and 11.6.1 CI/CD guardrails.
 - [pentagi](https://github.com/vxcontrol/pentagi) - Fully autonomous AI-powered agent system designed for penetration testing.
 - [Pentest-Swarm](https://github.com/Armur-Ai/Pentest-Swarm-AI) - Open-source autonomous pentester for web apps and APIs where recon, exploit and report agents coordinate via a pheromone-weighted blackboard, with non-LLM verification oracles and local-model support.
 - [Pipelock](https://github.com/luckyPipewrench/pipelock) - Open-source AI agent firewall. Single Go binary that scans HTTP, WebSocket, and MCP traffic for DLP, prompt injection, SSRF, and tool poisoning, with signed action receipts for independent verification. Apache 2.0.
