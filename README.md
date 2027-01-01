@@ -96,6 +96,7 @@
 - [AuditGate](https://github.com/sunwen1983/auditgate) - Open-source CLI that statically scans MCP server configs and agent skill files for risky permissions, exposed secrets, unpinned packages and prompt injection.
 - [Barrion](https://barrion.io/ai-pentesting) - Commercial AI pentesting for web apps and APIs. Agents test the running app like an attacker would, on demand or on a schedule, and findings are checked against the live app.
 - [Beacon Firewall](https://github.com/thefrostdev/beacon) - Open-source (AGPL-3.0) offline firewall for AI agents that checks each MCP tool call or shell command before it runs and allows, flags, holds or blocks it.
+- [bloodwall](https://github.com/yanstd888/bloodwall) - Agent security firewall written in Blood with secret redaction, MCP hash-pin scanning, and a credential guard for coding agents.
 - [brood-box](https://github.com/stacklok/brood-box) - CLI tool for running AI coding agents (Claude Code, Codex, OpenCode) inside hardware-isolated microVMs with snapshot isolation, egress control, and MCP authorization profiles.
 - [buglight](https://github.com/SpectreHQ-sec/buglight) - Local, pip-installable bug-hunting workbench: an LLM planner/worker loop hunts over an MCP toolset with a real-time map, scope-gated egress, evidence-backed findings with CVSS, and an optional local model to filter tool output. AGPL-3.0.
 - [BugTraceAI](https://github.com/BugTraceAI/BugTraceAI) - Open-source multi-agent platform for authorized web application security testing with validation, evidence capture, and reporting.
