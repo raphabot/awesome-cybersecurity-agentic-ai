@@ -189,6 +189,7 @@
 - [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - Open database of 354 real-world AI agent security incidents (2025 onward), each with a primary source, attack-chain diagram and confirmed-victim flag; tagged by attack type, including 51 records of agents used offensively. JSON/CSV exports, CC BY 4.0.
 - [PwnBench by Pwned Labs](https://github.com/pwnedlabs/pwnbench) - Results dataset from a benchmark of AI models as offensive security agents in live AWS and Kubernetes environments. Edition 1 covers 18 models, 10 scenarios and 540 attempts, with per-model and per-scenario scores, 95% intervals and declined attempts. CSV files, methodology and DOI, CC BY 4.0.
 - [UNSW-NB15](https://research.unsw.edu.au/projects/unsw-nb15-dataset) - Network traffic and labeled attack data for training and evaluating AI-based intrusion detection and response agents.
+- [Warden Lab Notes](https://github.com/oumuamuawarden/warden-lab-notes) - Aggregate data and a verification script for 180 isolated honeypot trials across six AI security agent configurations.
 
 ## Learning Resources/Podcast
 - [Agent & MCP Security Handbook](https://github.com/lsszz210/agent-mcp-security-handbook) - Open-source curriculum of 27 chapters and 28 Docker labs on AI agent and MCP security: tool poisoning, indirect prompt injection, sandbox escapes, memory poisoning, delegation chains and zero-trust MCP gateways (Korean).
